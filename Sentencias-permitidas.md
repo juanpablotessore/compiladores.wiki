@@ -4,7 +4,7 @@
 
 ####Ejemplo:
 
-`int a;`
+`DEFVAR a; ENDDEF`
 
 ### Asignación
 
