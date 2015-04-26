@@ -1,9 +1,30 @@
-# Sentencias permitidas
+## Sentencias permitidas
 
-## Asignación
+### Declaración
 
-## if 
+####Ejemplo:
 
-## repeat until
+`int a;`
 
+### Asignación
+
+####Ejemplo:
+
+`a = 5;`
+
+### if 
+####Ejemplo:
+
+```
+if(a == 5)
+{
+   a = 10;
+}
+```
+
+### repeat until
+
+repeat{
+
+}
 
