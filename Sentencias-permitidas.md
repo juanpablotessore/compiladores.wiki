@@ -4,7 +4,11 @@
 
 ####Ejemplo:
 
-`DEFVAR a; ENDDEF`
+```
+DEFVAR 
+   a:int; 
+ENDDEF
+```
 
 ### Asignación
 
